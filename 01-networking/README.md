@@ -1,0 +1,24 @@
+# Phase 1: CCNA networking
+
+Cisco networking labs, built first in Cisco Packet Tracer and then on real Cisco software in Cisco Modeling Labs (CML).
+
+| Lab | Topic | Status |
+| --- | --- | --- |
+| 1.1 | Device basics and secure access (SSH) | Planned |
+| 1.2 | VLANs and 802.1Q trunking | Planned |
+| 1.3 | Inter-VLAN routing | Planned |
+| 1.4 | Rapid PVST+ spanning tree | Planned |
+| 1.5 | EtherChannel (LACP) | Planned |
+| 1.6 | Static routing | Planned |
+| 1.7 | OSPFv2 and OSPFv3 | Planned |
+| 1.8 | DHCP and NAT/PAT | Planned |
+| 1.9 | Access control lists | Planned |
+| 1.10 | Layer 2 security | Planned |
+| 1.11 | IPv6 | Planned |
+| 1.12 | Wireless LAN | Planned |
+| 1.13 | First-hop redundancy (HSRP) | Planned |
+| 1.14 | AAA and network management | Planned |
+| 1.15 | Packet capture | Planned |
+| 1.16 | Troubleshooting drills | Planned |
+
+Each lab gets its own folder, such as `1.1-device-basics/`, holding the write-up (README.md), a topology image, cleaned configs and the lab file.

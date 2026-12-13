@@ -1,24 +1,30 @@
-# Phase 1: CCNA networking
+# IT Labs
 
-Cisco networking labs, built first in Cisco Packet Tracer and then on real Cisco software in Cisco Modeling Labs (CML).
+Hands-on IT labs in networking, systems, security and AI, built and documented in a home lab.
 
-| Lab | Topic | Status |
+## Lab phases
+
+| Phase | Focus | Folder |
 | --- | --- | --- |
-| 1.1 | Device basics and secure access (SSH) | Planned |
-| 1.2 | VLANs and 802.1Q trunking | Planned |
-| 1.3 | Inter-VLAN routing | Planned |
-| 1.4 | Rapid PVST+ spanning tree | Planned |
-| 1.5 | EtherChannel (LACP) | Planned |
-| 1.6 | Static routing | Planned |
-| 1.7 | OSPFv2 and OSPFv3 | Planned |
-| 1.8 | DHCP and NAT/PAT | Planned |
-| 1.9 | Access control lists | Planned |
-| 1.10 | Layer 2 security | Planned |
-| 1.11 | IPv6 | Planned |
-| 1.12 | Wireless LAN | Planned |
-| 1.13 | First-hop redundancy (HSRP) | Planned |
-| 1.14 | AAA and network management | Planned |
-| 1.15 | Packet capture | Planned |
-| 1.16 | Troubleshooting drills | Planned |
+| 1 | CCNA networking: VLANs, routing, OSPF, ACLs, wireless, network services | [01-networking](01-networking/) |
+| 2 | Infrastructure: Proxmox VE, OPNsense firewall, Active Directory, Linux servers, backups | [02-infrastructure](02-infrastructure/) |
+| 3 | Security operations and GRC: hardening, vulnerability scanning, SIEM, IDS, risk management | [03-security-grc](03-security-grc/) |
+| 4 | AI and automation: Python, Ansible, local AI models, MCP, AI security | [04-automation-ai](04-automation-ai/) |
+| Capstones | Multi-lab projects with scope, schedule, risks and results | [capstones](capstones/) |
 
-Each lab gets its own folder, such as `1.1-device-basics/`, holding the write-up (README.md), a topology image, cleaned configs and the lab file.
+## Lab index
+
+| Lab | Skills | Status |
+| --- | --- | --- |
+| 1.1 Device basics and secure access | Cisco IOS CLI, SSH | Planned |
+| 1.2 VLANs and trunking | VLANs, 802.1Q | Planned |
+
+<!-- When a lab is done, link its folder, for example [1.1 Device basics](01-networking/1.1-device-basics/), and change Status to Done. -->
+
+## How each lab is documented
+
+Every lab includes a goal, a topology diagram, build steps, verification, a break-and-fix exercise and lessons learned, using [this template](templates/lab-template.md). Passwords, keys and public IP addresses are removed before anything is committed.
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/muhammad-i-chaudhry/)
