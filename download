@@ -1,0 +1,51 @@
+# IT-Labs .gitignore
+# Keeps secrets, huge files and clutter out of the repo when you commit with Git or GitHub Desktop.
+# Browser uploads: still check every file yourself before you commit.
+
+# --- Secrets: never commit these ---
+.env
+.env.*
+!.env.example
+*.env
+*.key
+*.pem
+*.p12
+*.pfx
+*.kdbx
+id_rsa*
+id_ed25519*
+secrets.*
+*.secrets
+credentials.*
+.vault_pass*
+vault-pass*
+
+# --- VM and disk images (far too large for GitHub) ---
+*.iso
+*.ova
+*.ovf
+*.vmdk
+*.vdi
+*.qcow2
+*.vhd
+*.vhdx
+*.img
+
+# --- Raw packet captures (can contain private data; add cleaned ones on purpose) ---
+*.pcap
+*.pcapng
+
+# --- Python ---
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# --- Ansible ---
+*.retry
+
+# --- Logs and operating system clutter ---
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
