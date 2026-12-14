@@ -25,6 +25,8 @@ Test clients (PC, phone): DNS set manually to 192.0.2.11
 
 IP plan: 192.0.2.0/24 home LAN, flat (no VLANs yet). .1 router, .10 pve-host management, .11 Pi-hole.
 
+Addresses, hostnames and usernames on this page are examples (192.0.2.0/24 is reserved for documentation), not the real values.
+
 ## Build steps
 
 ### Host install
