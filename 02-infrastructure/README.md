@@ -4,7 +4,7 @@ A small company network on a Proxmox VE host: firewall, Windows domain, Linux se
 
 | Lab | Topic | Status |
 | --- | --- | --- |
-| 2.1 | Proxmox VE hypervisor | Planned |
+| [2.1](2.1-proxmox-pihole/) | Proxmox VE hypervisor (with Pi-hole DNS) | In progress |
 | 2.2 | OPNsense firewall and VLANs | Planned |
 | 2.3 | Windows Server domain (AD DS, DNS, DHCP) | Planned |
 | 2.4 | Group Policy | Planned |
