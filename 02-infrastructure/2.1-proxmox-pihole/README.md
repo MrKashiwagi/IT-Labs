@@ -95,7 +95,7 @@ CCNA 200-301 topics: 4.3 DHCP and DNS, 4.2 NTP, 4.8 SSH for remote access, 5.3 d
 
 - VM templates and snapshot roll-back (rest of roadmap Lab 2.1).
 - Second DNS resolver, then hand out Pi-hole through router DHCP.
-- Network segmentation: needs a second NIC or VLAN-capable switch (Lab 2.2).
+- Network segmentation (Lab 2.2): a VM-only lab can use an OPNsense VM with vmbr0 as WAN and a new bridge with no physical port as LAN. A second NIC or VLAN-capable switch is only needed to put physical devices on the lab network.
 
 ## Files
 
