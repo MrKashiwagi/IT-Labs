@@ -1,6 +1,6 @@
 # Lab 2.1: Proxmox VE host and Pi-hole DNS
 
-**Date:** 2026-12-13 | **Time spent:** [fill in] | **Tools:** Proxmox VE 9.3, Pi-hole v6, Debian 13 LXC, Rufus
+**Date:** 2026-12-13 | **Time spent:** 2.5 h | **Tools:** Proxmox VE 9.3, Pi-hole v6, Debian 13 LXC, Rufus
 **Skills:** Virtualization, Linux administration, SSH hardening, MFA, DNS, NTP, troubleshooting
 
 ## Goal
