@@ -18,6 +18,7 @@ Hands-on IT labs in networking, systems, security and AI, built and documented i
 | --- | --- | --- |
 | 1.1 Device basics and secure access | Cisco IOS CLI, SSH | Planned |
 | 1.2 VLANs and trunking | VLANs, 802.1Q | Planned |
+| [2.1 Proxmox VE host and Pi-hole](02-infrastructure/2.1-proxmox-pihole/) | Proxmox VE, LXC, SSH hardening, DNS | In progress |
 
 <!-- When a lab is done, link its folder, for example [1.1 Device basics](01-networking/1.1-device-basics/), and change Status to Done. -->
 
