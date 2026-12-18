@@ -5,7 +5,7 @@ Cisco networking labs, built first in Cisco Packet Tracer and then on real Cisco
 | Lab | Topic | Status |
 | --- | --- | --- |
 | [1.1](1.1-device-basics/) | Device basics and secure access (SSH) | Done |
-| 1.2 | VLANs and 802.1Q trunking | Planned |
+| [1.2](1.2-vlans-trunking/) | VLANs and 802.1Q trunking | Done |
 | 1.3 | Inter-VLAN routing | Planned |
 | 1.4 | Rapid PVST+ spanning tree | Planned |
 | 1.5 | EtherChannel (LACP) | Planned |
