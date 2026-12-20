@@ -1,0 +1,26 @@
+! SW3 - Lab 1.4 new switch (Cisco 2960, Packet Tracer)
+! Trimmed to lab-relevant lines.
+!
+hostname SW3
+!
+spanning-tree mode rapid-pvst
+!
+! VLANs 10 sales, 20 HR, 30 IT are created with "vlan" commands (stored in vlan.dat).
+!
+interface FastEthernet0/1
+ switchport access vlan 10
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet0/1
+ switchport trunk allowed vlan 10,20,30
+ switchport mode trunk
+ switchport nonegotiate
+!
+interface GigabitEthernet0/2
+ switchport trunk allowed vlan 10,20,30
+ switchport mode trunk
+ switchport nonegotiate
+!
+end
