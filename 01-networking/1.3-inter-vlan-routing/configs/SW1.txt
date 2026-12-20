@@ -1,0 +1,10 @@
+! SW1 - Lab 1.3 changes since Lab 1.2 (Cisco 2960, Packet Tracer)
+! Fa0/1-3 and the G0/1 trunk to SW2 are unchanged from Lab 1.2.
+! G0/2 goes to R1 G0/0 in Part A and to MLS1 G0/1 in Part B.
+!
+interface GigabitEthernet0/2
+ switchport trunk allowed vlan 10,20,30
+ switchport mode trunk
+ switchport nonegotiate
+!
+end
