@@ -1,6 +1,6 @@
 # Phase 1: CCNA networking
 
-Cisco networking labs, built first in Cisco Packet Tracer and then on real Cisco software in Cisco Modeling Labs (CML).
+Cisco networking labs built in Cisco Packet Tracer. Some later labs are planned for Cisco Modeling Labs (CML), which runs real Cisco software.
 
 | Lab | Topic | Status |
 | --- | --- | --- |
@@ -21,4 +21,4 @@ Cisco networking labs, built first in Cisco Packet Tracer and then on real Cisco
 | 1.15 | Packet capture | Planned |
 | 1.16 | Troubleshooting drills | Planned |
 
-Each lab gets its own folder, such as `1.1-device-basics/`, holding the write-up (README.md), a topology image, cleaned configs and the lab file.
+Each lab gets its own folder, such as `1.1-device-basics/`, holding the write-up (README.md, with a topology diagram) and cleaned configs.

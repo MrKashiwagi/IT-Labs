@@ -14,7 +14,7 @@ Home router (gateway, DHCP, DNS) 192.0.2.1
         |
    Home LAN 192.0.2.0/24
         |
-   pve-host  Spare mini PC (single NIC)
+   pve-host  Spare mini PC
    192.0.2.10  Proxmox VE 9.3, bridge vmbr0
         |
         +-- CT 100 pihole  192.0.2.11  unprivileged LXC, Debian 13, 1 core / 512 MB / 8 GB
@@ -53,7 +53,7 @@ Addresses, hostnames and usernames on this page are examples (192.0.2.0/24 is re
 
 ### Firmware hardening
 
-10. Disabled Intel AMT (out-of-band management) in the firmware.
+10. Disabled out-of-band remote management in the firmware.
 11. Set a BIOS administrator password.
 
 ### Pi-hole
@@ -68,7 +68,7 @@ Addresses, hostnames and usernames on this page are examples (192.0.2.0/24 is re
 | Test | Result | What it proved |
 | --- | --- | --- |
 | `sha256sum` on the ISO | Matched the published hash | Install media was not corrupted or tampered with |
-| `grep -c -E 'vmx|svm' /proc/cpuinfo` | 16 | VT-x is enabled in firmware, so KVM VMs can run |
+| `grep -c -E 'vmx\|svm' /proc/cpuinfo` | Non-zero count | Hardware virtualization is enabled in firmware, so KVM VMs can run |
 | `sshd -T \| grep -E 'permitrootlogin\|passwordauthentication'` | `prohibit-password`, `no` | The drop-in file is the effective config |
 | SSH login with password only | Refused | Password logins are actually blocked, not just configured off |
 | Web UI login as `labadmin@pve` | Prompted for TOTP | 2FA is enforced on the admin account |
