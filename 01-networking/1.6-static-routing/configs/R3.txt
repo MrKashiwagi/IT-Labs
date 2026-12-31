@@ -1,0 +1,23 @@
+! R3 - Lab 1.6 static routing (Cisco 2911, Packet Tracer)
+! Trimmed to lab-relevant lines.
+!
+hostname R3
+!
+interface GigabitEthernet0/0
+ ip address 192.168.3.1 255.255.255.0
+ no shutdown
+!
+interface GigabitEthernet0/1
+ ip address 10.0.13.2 255.255.255.252
+ no shutdown
+!
+interface GigabitEthernet0/2
+ ip address 10.0.23.2 255.255.255.252
+ no shutdown
+!
+ip route 192.168.1.0 255.255.255.0 10.0.13.1
+ip route 192.168.2.0 255.255.255.0 10.0.23.1
+ip route 192.168.1.0 255.255.255.0 10.0.23.1 5
+ip route 0.0.0.0 0.0.0.0 10.0.23.1
+!
+end

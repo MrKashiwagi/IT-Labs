@@ -17,7 +17,11 @@ Hands-on IT labs in networking, systems, security and AI, built and documented i
 | Lab | Skills | Status |
 | --- | --- | --- |
 | [1.1 Device basics and secure access](01-networking/1.1-device-basics/) | Cisco IOS CLI, SSH | Done |
-| 1.2 VLANs and trunking | VLANs, 802.1Q | Planned |
+| [1.2 VLANs and trunking](01-networking/1.2-vlans-trunking/) | VLANs, 802.1Q | Done |
+| [1.3 Inter-VLAN routing](01-networking/1.3-inter-vlan-routing/) | Router-on-a-stick, Layer 3 switching | Done |
+| [1.4 Rapid PVST+](01-networking/1.4-rapid-pvst/) | Spanning tree, PortFast, BPDU Guard | Done |
+| [1.5 EtherChannel](01-networking/1.5-etherchannel/) | LACP, link redundancy | Done |
+| [1.6 Static routing](01-networking/1.6-static-routing/) | Static, default and floating routes | Done |
 | [2.1 Proxmox VE host and Pi-hole](02-infrastructure/2.1-proxmox-pihole/) | Proxmox VE, LXC, SSH hardening, DNS | In progress |
 
 <!-- When a lab is done, link its folder, for example [1.1 Device basics](01-networking/1.1-device-basics/), and change Status to Done. -->

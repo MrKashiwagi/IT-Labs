@@ -9,7 +9,7 @@ One sentence on what this lab proves.
 
 ## Topology
 
-![Topology](topology.png)
+[Text diagram of the devices and links]
 
 IP plan: [subnets and VLANs]
 
@@ -32,4 +32,3 @@ IP plan: [subnets and VLANs]
 ## Files
 
 - `configs/` cleaned device configs
-- `[lab file]` Packet Tracer or CML file

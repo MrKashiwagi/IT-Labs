@@ -9,8 +9,6 @@ Configure a Cisco router and switch so they can be managed only over SSH with lo
 
 ## Topology
 
-![Topology](topology.png)
-
 ```
 R1 (2911) G0/0 ---- G0/1 SW1 (2960-24TT) Fa0/1 ---- Fa0 PC1
 ```
