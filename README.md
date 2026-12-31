@@ -26,6 +26,8 @@ Hands-on IT labs in networking, systems, security and AI, built and documented i
 
 Every lab includes a goal, a topology diagram, build steps, verification, a break-and-fix exercise and lessons learned, using [this template](templates/lab-template.md). Passwords, keys and public IP addresses are removed before anything is committed.
 
+I build, test and troubleshoot every lab myself. I use Claude as a study coach and to help draft the write-ups.
+
 ## Contact
 
 [LinkedIn](https://www.linkedin.com/in/muhammad-i-chaudhry/)
