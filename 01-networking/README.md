@@ -8,7 +8,7 @@ Cisco networking labs, built first in Cisco Packet Tracer and then on real Cisco
 | [1.2](1.2-vlans-trunking/) | VLANs and 802.1Q trunking | Done |
 | [1.3](1.3-inter-vlan-routing/) | Inter-VLAN routing | Done |
 | [1.4](1.4-rapid-pvst/) | Rapid PVST+ spanning tree | Done |
-| 1.5 | EtherChannel (LACP) | Planned |
+| [1.5](1.5-etherchannel/) | EtherChannel (LACP) | Done |
 | 1.6 | Static routing | Planned |
 | 1.7 | OSPFv2 and OSPFv3 | Planned |
 | 1.8 | DHCP and NAT/PAT | Planned |
